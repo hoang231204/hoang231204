@@ -12,7 +12,7 @@
 
 - **name:** Hoang Nguyen  
 - **role:** Back-end Developer  
-- **backend:** Node.js/ExpressJS, Laravel, Django  
+- **backend:** Node.js/ExpressJS, Django  
 - **frontend:** PUG, ReactJS, React Native  
 - **focus:** Security and Performance Optimization  
 - **location:** Vietnam 🇻🇳  
@@ -34,7 +34,7 @@
 
 ### Back-end
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,django" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django" />
 </p>
 
 ### Languages
