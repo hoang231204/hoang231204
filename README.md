@@ -12,14 +12,14 @@
 
 - **name:** Hoang Nguyen  
 - **role:** Back-end Developer  
-- **backend:** Node.js/ExpressJS, Laravel  
-- **frontend:** PUG, ReactJS  
+- **backend:** Node.js/ExpressJS, Laravel, Django  
+- **frontend:** PUG, ReactJS, React Native  
 - **focus:** Security and Performance Optimization  
 - **location:** Vietnam 🇻🇳  
 - **currently_working_on:** SoftDreams-Software  
 - **passion:** Building secure, efficient, and scalable backend systems that deliver real business value
 
-💡 I'm a Back-end Developer passionate about building secure and high-performance server-side applications. I mainly work with Node.js and PHP, focusing on API security, authorization, and system optimization. With additional front-end experience in PUG and ReactJS, I can collaborate effectively across the stack.
+💡 I'm a Back-end Developer passionate about building secure and high-performance server-side applications. I mainly work with Node.js, PHP, and Python (Django), focusing on API security, authorization, and system optimization. With additional front-end and mobile experience in PUG, ReactJS, and React Native, I can collaborate effectively across the stack.
 
 ---
 
@@ -28,12 +28,13 @@
 ### Front-end
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/PUG-1E1E2F?style=for-the-badge&logo=pug&logoColor=A86454" />
 </p>
 
 ### Back-end
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,django" />
 </p>
 
 ### Languages
