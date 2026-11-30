@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Hoang Nguyen</h1>
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Back-end;Passionate+about+System+Security;Building+Secure+%26+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Back-end+Developer;Passionate+about+System+Security;Building+Secure+%26+Scalable+Systems" alt="Typing SVG" />
 </h3>
 
 <p align="center">
