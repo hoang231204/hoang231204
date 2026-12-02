@@ -39,7 +39,7 @@
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=js,ts,java,python" />
 </p>
 
 ### Database
